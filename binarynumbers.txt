@@ -1,0 +1,14 @@
+#include < stdio.h >
+int main()
+{
+  int N = 11011
+  int a = 1;
+  int answer = 0;
+  while (N != 0) {
+       answer = answer + (N % 10) * a;
+       N = N / 10;
+       a = a * 2;
+}
+print f ("%d", answer);
+return 0;
+}
